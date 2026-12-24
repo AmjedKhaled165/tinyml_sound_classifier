@@ -1,0 +1,23 @@
+{
+  "global_mean": -10.785725593566895,
+  "global_std": 6.457641124725342,
+  "sample_rate": 16000,
+  "n_mels": 40,
+  "n_fft": 1024,
+  "hop_length": 512,
+  "input_shape": [
+    1,
+    30,
+    40,
+    1
+  ],
+  "classes": [
+    "smoke_alarm",
+    "doorbell",
+    "knock",
+    "background_noise"
+  ],
+  "test_accuracy": 0.9937499761581421,
+  "architecture": "Temporal-DS-CNN",
+  "agc_enabled": false
+}

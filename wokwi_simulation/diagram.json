@@ -1,0 +1,256 @@
+  {
+    "version": 1,
+    "author": "Sonolith STEM Team",
+    "editor": "wokwi",
+    "parts": [
+      {
+        "type": "board-pi-pico-w",
+        "id": "pico",
+        "top": 0,
+        "left": 0,
+        "attrs": {}
+      },
+      {
+        "type": "wokwi-ssd1306",
+        "id": "oled",
+        "top": -150,
+        "left": -20,
+        "attrs": {
+          "i2cAddress": "0x3c"
+        }
+      },
+      {
+        "type": "wokwi-led",
+        "id": "led_red",
+        "top": -60,
+        "left": 160,
+        "attrs": {
+          "color": "red",
+          "label": "Smoke Alarm (GP2)"
+        }
+      },
+      {
+        "type": "wokwi-led",
+        "id": "led_blue",
+        "top": 0,
+        "left": 160,
+        "attrs": {
+          "color": "blue",
+          "label": "Doorbell (GP3)"
+        }
+      },
+      {
+        "type": "wokwi-led",
+        "id": "led_green",
+        "top": 60,
+        "left": 160,
+        "attrs": {
+          "color": "green",
+          "label": "Knock (GP6)"
+        }
+      },
+      {
+        "type": "wokwi-resistor",
+        "id": "r1",
+        "top": -45,
+        "left": 110,
+        "attrs": {
+          "value": "220"
+        }
+      },
+      {
+        "type": "wokwi-resistor",
+        "id": "r2",
+        "top": 15,
+        "left": 110,
+        "attrs": {
+          "value": "220"
+        }
+      },
+      {
+        "type": "wokwi-resistor",
+        "id": "r3",
+        "top": 75,
+        "left": 110,
+        "attrs": {
+          "value": "220"
+        }
+      },
+      {
+        "type": "wokwi-pushbutton",
+        "id": "btn_stop",
+        "top": 150,
+        "left": 30,
+        "attrs": {
+          "color": "red",
+          "label": "Stop/Snooze (GP8)"
+        }
+      },
+      {
+        "type": "wokwi-led",
+        "id": "led_vibe",
+        "top": 120,
+        "left": -120,
+        "attrs": {
+          "color": "orange",
+          "label": "Wristband Vibration (GP7)"
+        }
+      },
+      {
+        "type": "wokwi-resistor",
+        "id": "r4",
+        "top": 105,
+        "left": -60,
+        "attrs": {
+          "value": "220"
+        }
+      }
+    ],
+    "connections": [
+      [
+        "pico:GP4",
+        "oled:SDA",
+        "green",
+        [
+          "h0"
+        ]
+      ],
+      [
+        "pico:GP5",
+        "oled:SCL",
+        "blue",
+        [
+          "h0"
+        ]
+      ],
+      [
+        "pico:3V3",
+        "oled:VCC",
+        "red",
+        [
+          "h0"
+        ]
+      ],
+      [
+        "pico:GND.1",
+        "oled:GND",
+        "black",
+        [
+          "h0"
+        ]
+      ],
+      [
+        "pico:GP2",
+        "r1:1",
+        "red",
+        [
+          "h0"
+        ]
+      ],
+      [
+        "r1:2",
+        "led_red:A",
+        "red",
+        [
+          "h0"
+        ]
+      ],
+      [
+        "led_red:C",
+        "pico:GND.2",
+        "black",
+        [
+          "h0"
+        ]
+      ],
+      [
+        "pico:GP3",
+        "r2:1",
+        "blue",
+        [
+          "h0"
+        ]
+      ],
+      [
+        "r2:2",
+        "led_blue:A",
+        "blue",
+        [
+          "h0"
+        ]
+      ],
+      [
+        "led_blue:C",
+        "pico:GND.2",
+        "black",
+        [
+          "h0"
+        ]
+      ],
+      [
+        "pico:GP6",
+        "r3:1",
+        "green",
+        [
+          "h0"
+        ]
+      ],
+      [
+        "r3:2",
+        "led_green:A",
+        "green",
+        [
+          "h0"
+        ]
+      ],
+      [
+        "led_green:C",
+        "pico:GND.3",
+        "black",
+        [
+          "h0"
+        ]
+      ],
+      [
+        "pico:GP8",
+        "btn_stop:2.l",
+        "orange",
+        [
+          "h0"
+        ]
+      ],
+      [
+        "btn_stop:1.l",
+        "pico:GND.3",
+        "black",
+        [
+          "h0"
+        ]
+      ],
+      [
+        "pico:GP7",
+        "r4:1",
+        "orange",
+        [
+          "h0"
+        ]
+      ],
+      [
+        "r4:2",
+        "led_vibe:A",
+        "orange",
+        [
+          "h0"
+        ]
+      ],
+      [
+        "led_vibe:C",
+        "pico:GND.5",
+        "black",
+        [
+          "h0"
+        ]
+      ]
+    ],
+    "dependencies": {}
+  }

@@ -1,0 +1,18 @@
+{
+  "classes": [
+    "smoke_alarm",
+    "doorbell",
+    "knock",
+    "background_noise"
+  ],
+  "num_classes": 4,
+  "sample_rate": 16000,
+  "duration_sec": 1.0,
+  "audio_length": 16000,
+  "n_fft": 1024,
+  "hop_length": 512,
+  "n_mels": 40,
+  "feature_type": "MFE (Mel-Filterbank Energy, No Pre-emphasis)",
+  "quantization": "int8",
+  "model_architecture": "2D CNN with Dual Pooling (Avg + Max)"
+}

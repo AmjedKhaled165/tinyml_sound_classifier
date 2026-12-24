@@ -1,0 +1,40 @@
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.spec
+build/
+dist/
+.vscode/
+.idea/
+
+# Temporary / scratch files
+scratch/
+*.tmp
+*.log
+
+# Large datasets, audio caches & archives (not for Git)
+audio_cache_esc50/
+dataset_pico2w/
+Sounds_train_test/
+*.zip
+
+# Exact duplicate files
+sonolith_app.py
+Run_Sonolith.bat
+Run_SoundGuard_AI.bat
+SoundGuard_AI.bat
+model_output/sound_classifier_pico2w.tflite
+model_output/norm_config_pico2w.json
+arduino_deployment/sound_classifier/model_data_pico2w.h
+wokwi_simulation/sketch.ino
+
+# Stray / superseded root copies & old experimental scripts
+arduino_deployment/model_data.h
+arduino_deployment/sound_classifier.ino
+01_*.py
+01[b-p]_*.py
+02_*.py
+02[c-f]_*.py
+03_*.py
+03b_*.py
