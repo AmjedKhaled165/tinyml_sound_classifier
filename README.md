@@ -4,7 +4,7 @@
 
 ---
 
-## 📋 Engineering Specifications (Dual-Unit Architecture)
+## Engineering Specifications (Dual-Unit Architecture)
 
 ### 1. Central Wall Station (Raspberry Pi Pico W):
 | Component | Specification & Details |
@@ -30,7 +30,7 @@
 
 ---
 
-## 🎯 Haptic Intensity Mapping (Wrist Vibration Patterns)
+## Haptic Intensity Mapping (Wrist Vibration Patterns)
 
 | Acoustic Event | Detection Engine | BLE Protocol | Vibration Duty Cycle (PWM) | Wrist Haptic Feedback Pattern |
 |---|---|:---:|---|---|
@@ -41,7 +41,7 @@
 
 ---
 
-## 📂 Project Repository Structure
+## Project Repository Structure
 
 ```text
 tinyml_sound_classifier/
